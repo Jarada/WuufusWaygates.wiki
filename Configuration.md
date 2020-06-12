@@ -35,12 +35,13 @@ Waygates:
 
 Blocks Required allows you to modify the key blocks required when building Waygates. By default, this is two emerald blocks, but you can change this and add additional options. You will need to provide the matched [material:data](https://minecraftitemids.com/) in each case. 
 
-Below is an example where not only have we changed two emerald blocks to four diamond blocks, but we also provide an option for players to instead build with three obsidian blocks, so they can use either method. The combinations are endless.
+Below is an example where not only have we changed two emerald blocks to four diamond blocks, but we also provide an option for players to instead build with two obsidian blocks and one gold block, so they can use either method. The combinations are endless.
 
 ```
   BLOCKS_REQUIRED:
     '1':
       DIAMOND_BLOCK: 4
     '2':
-      OBSIDIAN: 3
+      OBSIDIAN: 2
+      GOLD_BLOCK: 1
 ```
