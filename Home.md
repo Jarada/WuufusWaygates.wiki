@@ -1,0 +1,3 @@
+Wuufu's Waygates is a gate plugin inspired by [Creative Gates](https://dev.bukkit.org/projects/creativegates) and [Stargate](https://dev.bukkit.org/projects/stargate), that allows players to create gates out of any material (minus a couple of key blocks) and connect them into interconnected networks without using a single command. The plugin is highly configurable, with an easy to pickup but deep permission system, as well as highly translatable, with every message provided for easy translation.
+
+This project is licensed under the [GNU General Public License version 3](https://dev.bukkit.org/project/82007/license).
