@@ -1,0 +1,108 @@
+## Permission Sets
+
+Wuufu's Waygates has a wide arrange of permissions allowing for extensive versatility. Before we go too deep, here are a few quick permission sets to get you off the ground running.
+
+### Players should be able to build public, invite and private networks of gates and join system networks
+
+Add `wg.player.global`
+
+### Players should be able to build just private and invite networks of gates
+
+Add `wg.player`
+
+### Players should only be able to access certain system networks in certain worlds
+
+Add `wg.player` and `wg.create.network.global`. 
+
+Then the following is a good example of system gate setup using context (example in [LuckPerms documentation](https://github.com/lucko/LuckPerms/wiki/Context)). Here I setup the Overworld and Ocean for the main world, the Nether and The End networks for their respective worlds, and the Underworld to run through them all, but you can make it as you desire!
+
+```
+wg.network.overworld world=world
+wg.network.ocean world=world
+wg.network.nether world=world_nether
+wg.network.the_end world=world_the_end
+wg.network.underworld
+```
+
+### Players should only be able to add gates to certain global networks, and not create global networks
+
+Use `wg.player`, then add the networks you want (for system networks see previous permission set).
+
+For custom global networks, you just find the network key (which is the network name removing color codes and replacing spaces with underscores). For example, "&aMy Network Name" would have the key `my_network_name`. Then add the permission `wg.network.my_network_name` and you're sorted!
+
+### Permission to give to users who need to access private/hidden gates
+
+`wg.admin` does this, but will also lump in other permissions (like being a global player), `wg.bypass` is the singular permission.
+
+## Permissions
+
+Permissions listed under each permission are the children of that permission.
+
+### Admin Permissions
+
+`wg.*` | Grants all plugin permissions
+* `wg.admin`
+* `wg.command.*`
+
+`wg.admin` | Grants ability to access/modify any gate and avoid constructor consumption
+* `wg.player.global`
+* `wg.create.network.fixed`
+* `wg.bypass` | Bypass private/hidden gates (so you can use/see them)
+
+`wg.command.*` | Grants ability to use every command
+* `wg.command.reload` | Reload config
+* `wg.command.world.*`
+
+`wg.command.world.*` | Grants ability to view/modify gates in worlds
+* `wg.command.world.list` | list gates in world
+* `wg.command.world.delete` | delete gates in world
+
+### Player Permissions
+
+`wg.player.global` | Ability to travel through gates, create gates, assign gates as private/hidden/fixed destination, join gates to all networks, and create global/private/invite networks
+* `wg.player`
+* `wg.create.network.global`
+* `wg.network.*`
+
+`wg.player` | Ability to travel through gates, create gates, assign gates as private/hidden/fixed destination, join gates to private/invite networks, and create private/invite networks
+* `wg.travel` | Travel through gates
+* `wg.key.use` | Use Waygate Keys to activate gates
+* `wg.assign.*` | Assign gates as private/hidden/fixed destination
+* `wg.create.gate` | Create gates
+* `wg.create.network.private` | Create private networks
+* `wg.create.network.invite` | Create invite networks
+
+### Gate Permissions
+
+`wg.assign.*` | Assign flags to gates
+* `wg.assign.destination` | Fixed destination flag
+* `wg.assign.private` | Private gate flag
+* `wg.assign.hidden` | Hidden gate flag
+
+`wg.create.gate` | Create gates
+
+### Network Permissions
+
+`wg.create.network.*` | Create networks of any type
+* `wg.create.network.global` | Create global networks
+* `wg.create.network.invite` | Create invite networks
+* `wg.create.network.fixed` | Create fixed networks
+* `wg.create.network.private` | Create private networks
+
+`wg.network.*` | Add gates you create to any fixed/global/system network
+* `wg.network.overworld` 
+* `wg.network.nether`
+* `wg.network.underworld`
+* `wg.network.the_end`
+* `wg.network.ocean`
+* `wg.network.global` | All Custom Global networks
+* `wg.network.fixed` | All Custom Fixed networks
+* `wg.network.[name]` | Networks that are named as [name]. _For access permissions, strip case and color, and replace spaces with underscores. Example: A network titled "&aMy Network Name" would have an access permission of "wg.network.my_network_name"_
+
+### Create Permission
+
+This is a catch all for creating everything, if you are using custom permission groups
+
+`wg.create.*`
+* `wg.create.gate`
+* `wg.create.network.*`
