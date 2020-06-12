@@ -45,3 +45,7 @@ Below is an example where not only have we changed two emerald blocks to four di
       OBSIDIAN: 2
       GOLD_BLOCK: 1
 ```
+
+### Messages
+
+Underneath the base config in config.yml there is a Messages section not shown here. Every bit of static text this plugin has is stored there for easy translation or to give a unique spin on your server.
