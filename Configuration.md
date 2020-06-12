@@ -1,0 +1,46 @@
+## config.yml
+```
+Waygates:
+  # Max Area for Gate Construction
+  MAX_AREA: 200
+
+  # Max Length for Gate Names
+  WG_NAME_MAX_LENGTH: 18
+
+  # Max Length for Gate Descriptions
+  WG_DESC_MAX_LENGTH: 100
+
+  # Max Length for Network Names
+  WG_NETWORK_NAME_MAX_LENGTH: 18
+
+  # Time Waygate remains open in seconds (min 5, max 300)
+  WG_GATE_ACTIVATION_TIME: 20
+
+  # Whether or not the Waygate Constructor is consumed on use
+  WG_CONSTRUCTOR_CONSUMES: true
+
+  # Whether or not players will be automatically provided with a Waygate Key and it is kept in their inventory
+  WG_KEY_PERMANENT: false
+
+  # Whether or not zombie pigmen are allowed to spawn around Waygates
+  WG_ZOMBIE_PIGMAN_ALLOWED: false
+
+  # The blocks required for building Waygates
+  BLOCKS_REQUIRED:
+    '1':
+      EMERALD_BLOCK: 2
+```
+
+### Blocks Required
+
+Blocks Required allows you to modify the key blocks required when building Waygates. By default, this is two emerald blocks, but you can change this and add additional options. You will need to provide the matched [material:data](https://minecraftitemids.com/) in each case. 
+
+Below is an example where not only have we changed two emerald blocks to four diamond blocks, but we also provide an option for players to instead build with three obsidian blocks, so they can use either method. The combinations are endless.
+
+```
+  BLOCKS_REQUIRED:
+    '1':
+      DIAMOND_BLOCK: 4
+    '2':
+      OBSIDIAN: 3
+```
