@@ -86,6 +86,7 @@ Permissions listed under each permission are the children of that permission.
 * `wg.assign.hidden` | Hidden gate flag
 
 `wg.create.gate` | Create gates
+
 `wg.create.gate.amount.X` | Allow creation of X number of gates, where X is between 1 and 100
 
 ### Network Permissions
