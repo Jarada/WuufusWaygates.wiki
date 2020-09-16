@@ -16,12 +16,6 @@ Add `wg.player` and `wg.create.network.global`.
 
 Then the following is a good example of system gate setup using context (example in [LuckPerms documentation](https://github.com/lucko/LuckPerms/wiki/Context)). Here I setup the Overworld and Ocean for the main world, the Nether and The End networks for their respective worlds, and the Underworld to run through them all, but you can make it as you desire!
 
-### Players should only be able to build 15 Waygates that they own
-
-Add `wg.create.gate.amount.15`.
-
-You can set the amount from anywhere between 1 and 100.
-
 ```
 wg.network.overworld world=world
 wg.network.ocean world=world
@@ -35,6 +29,12 @@ wg.network.underworld
 Use `wg.player`, then add the networks you want (for system networks see previous permission set).
 
 For custom global networks, you just find the network key (which is the network name removing color codes and replacing spaces with underscores). For example, "&aMy Network Name" would have the key `my_network_name`. Then add the permission `wg.network.my_network_name` and you're sorted!
+
+### Players should only be able to build 15 Waygates that they own
+
+Add `wg.create.gate.amount.15`.
+
+You can set the amount from anywhere between 1 and 100.
 
 ### Permission to give to users who need to access private/hidden gates
 
