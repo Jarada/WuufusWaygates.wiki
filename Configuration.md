@@ -13,7 +13,7 @@ Waygates:
   # Max Length for Network Names
   WG_NETWORK_NAME_MAX_LENGTH: 18
 
-  # Time Waygate remains open in seconds (min 5, max 300)
+  # Time that Timed Waygates remain open in seconds (min 5, max 300)
   WG_GATE_ACTIVATION_TIME: 20
 
   # Whether or not the Waygate Constructor is consumed on use
