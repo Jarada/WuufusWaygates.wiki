@@ -81,6 +81,7 @@ Permissions listed under each permission are the children of that permission.
 ### Gate Permissions
 
 `wg.assign.*` | Assign flags to gates
+* `wg.assign.alwayson` | Always On flag
 * `wg.assign.destination` | Fixed destination flag
 * `wg.assign.private` | Private gate flag
 * `wg.assign.hidden` | Hidden gate flag
