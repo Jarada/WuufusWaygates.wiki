@@ -10,7 +10,7 @@ Add `wg.player.global`
 
 Add `wg.player`
 
-### Players should should be able to build public, invite and private networks of gates, but only be able to access certain system networks in certain worlds
+### Players should be able to build public, invite and private networks of gates, but only be able to access certain system networks in certain worlds
 
 Add `wg.player` and `wg.create.network.global`. 
 
