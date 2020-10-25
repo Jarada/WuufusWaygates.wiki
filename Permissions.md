@@ -50,7 +50,7 @@ Permissions listed under each permission are the children of that permission.
 * `wg.admin`
 * `wg.command.*`
 
-`wg.admin` | Grants ability to access/modify any gate and avoid constructor consumption
+`wg.admin` | Grants ability to access/modify any gate and avoid constructor and/or key consumption
 * `wg.player.global`
 * `wg.create.network.fixed`
 * `wg.bypass` | Bypass private/hidden gates (so you can use/see them)
