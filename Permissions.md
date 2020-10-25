@@ -84,6 +84,10 @@ Permissions listed under each permission are the children of that permission.
 * `wg.create.network.private` | Create private networks
 * `wg.create.network.invite` | Create invite networks
 
+`wg.craft.*` | Craft Waygate Constructors and Waygate Keys
+* `wg.craft.constructor`
+* `wg.craft.key`
+
 ### Gate Permissions
 
 `wg.assign.*` | Assign flags to gates
@@ -116,11 +120,7 @@ Permissions listed under each permission are the children of that permission.
 
 ### Create Permission
 
-This is a catch all for crafting/creating everything, if you are using custom permission groups
-
-`wg.craft.*`
-* `wg.craft.constructor`
-* `wg.craft.key`
+This is a catch all for creating everything, if you are using custom permission groups
 
 `wg.create.*`
 * `wg.create.gate`
