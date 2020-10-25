@@ -22,6 +22,9 @@ Waygates:
   # Whether or not the Waygate Constructor is consumed on use
   WG_CONSTRUCTOR_CONSUMES: true
 
+  # Whether or not the Waygate Key is consumed on gate activation while using a key; will not consume if key is permanent
+  WG_KEY_CONSUMES: false
+
   # Whether or not players will be automatically provided with a Waygate Key and it is kept in their inventory
   WG_KEY_PERMANENT: false
 
