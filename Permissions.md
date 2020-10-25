@@ -77,7 +77,7 @@ Permissions listed under each permission are the children of that permission.
 
 `wg.player` | Ability to travel through gates, create gates, assign gates as private/hidden/fixed destination/always on, join gates to private/invite networks, and create private/invite networks
 * `wg.travel` | Travel through gates
-* `wg.craft.*` | Craft Waygate Constructors and Waygate Keys
+* `wg.craft.*`
 * `wg.key.use` | Use Waygate Keys to activate gates
 * `wg.assign.*` | Assign gates as private, hidden, fixed destination, and/or always on
 * `wg.create.gate` | Create gates
