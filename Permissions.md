@@ -56,8 +56,13 @@ Permissions listed under each permission are the children of that permission.
 * `wg.bypass` | Bypass private/hidden gates (so you can use/see them)
 
 `wg.command.*` | Grants ability to use every command
+* `wg.command.item.*`
 * `wg.command.reload` | Reload config
 * `wg.command.world.*`
+
+`wg.command.item.*` | Grants ability to spawn items
+* `wg.command.item.constructor` | spawn Waygate Constructors
+* `wg.command.item.key` | spawn Waygate Keys
 
 `wg.command.world.*` | Grants ability to view/modify gates in worlds
 * `wg.command.world.list` | list gates in world
@@ -72,6 +77,7 @@ Permissions listed under each permission are the children of that permission.
 
 `wg.player` | Ability to travel through gates, create gates, assign gates as private/hidden/fixed destination/always on, join gates to private/invite networks, and create private/invite networks
 * `wg.travel` | Travel through gates
+* `wg.craft.*` | Craft Waygate Constructors and Waygate Keys
 * `wg.key.use` | Use Waygate Keys to activate gates
 * `wg.assign.*` | Assign gates as private, hidden, fixed destination, and/or always on
 * `wg.create.gate` | Create gates
@@ -110,7 +116,11 @@ Permissions listed under each permission are the children of that permission.
 
 ### Create Permission
 
-This is a catch all for creating everything, if you are using custom permission groups
+This is a catch all for crafting/creating everything, if you are using custom permission groups
+
+`wg.craft.*`
+* `wg.craft.constructor`
+* `wg.craft.key`
 
 `wg.create.*`
 * `wg.create.gate`
