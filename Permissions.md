@@ -46,7 +46,7 @@ Permissions listed under each permission are the children of that permission.
 
 ### Admin Permissions
 
-`wg.*` | Grants all plugin permissions
+`wg.*` / `wg.all` | Grants all plugin permissions (aliased to offset issues with WorldGuard using same permission structure)
 * `wg.admin`
 * `wg.command.*`
 
