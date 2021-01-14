@@ -9,4 +9,4 @@
 
 ## Aliases
 
-You can also replace `/wg` with either `/wayg` or `/waygates`.
+You can also replace `/wg` with either `/wayg` or `/waygates`
