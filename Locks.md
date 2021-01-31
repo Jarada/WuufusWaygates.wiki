@@ -1,4 +1,4 @@
-Locks are special Waygate Keys generated through commands that allow players to access only a specific gate. This is useful in instances where, for example, a server has a dungeon with a set of rooms, with access to each room restricted to performing a certain access, like completing a puzzle or defeating a boss. The loot can include a Waygate Key which activates a nearby gate, giving players access to the next area of the dungeon only after finishing the outstanding tasks in the area.
+Locks are special Waygate Keys generated through commands that allow players to access only a specific gate. This is useful in instances where, for example, a server has a dungeon with a set of rooms, with access to each room restricted to players performing certain actions first, like completing a puzzle or defeating a boss. The loot can include a Waygate Key which activates a nearby gate, giving players access to the next area of the dungeon only after finishing the outstanding tasks in the area.
 
 ## Generating a Waygate Key Lock
 
