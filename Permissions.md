@@ -63,6 +63,7 @@ Permissions listed under each permission are the children of that permission.
 `wg.command.item.*` | Grants ability to spawn items
 * `wg.command.item.constructor` | spawn Waygate Constructors
 * `wg.command.item.key` | spawn Waygate Keys
+* `wg.command.item.lock` | spawn Waygate Keys [locked](https://github.com/Jarada/WuufusWaygates/wiki/Locks) to a specific Waygate
 
 `wg.command.world.*` | Grants ability to view/modify gates in worlds
 * `wg.command.world.list` | list gates in world
