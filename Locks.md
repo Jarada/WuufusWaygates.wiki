@@ -2,7 +2,7 @@ Locks are special Waygate Keys generated through commands that allow players to 
 
 ## Generating a Waygate Key Lock
 
-Stand in front of the Waygate you wish to generate the key for and use the command: `/wg lock`. If you use the (NBT API)[https://www.spigotmc.org/resources/7939], the UUID of the Gate will be included as a NBT tag, otherwise it will be included in the item's lore.
+Stand in front of the Waygate you wish to generate the key for and use the command: `/wg lock`. If you use the [NBT API](https://www.spigotmc.org/resources/7939), the UUID of the Gate will be included as a NBT tag, otherwise it will be included in the item's lore.
 
 ## Configuring the Waygate
 
