@@ -1,3 +1,7 @@
+## New to Permissions?
+
+If you're new to permissions and have no idea what they are, check out the [Permissions Setup](https://github.com/Jarada/WuufusWaygates/wiki/Permissions-Setup) guide.
+
 ## Permission Sets
 
 Wuufu's Waygates has a wide arrange of permissions allowing for extensive versatility. Before we go too deep, here are a few quick permission sets to get you off the ground running.
