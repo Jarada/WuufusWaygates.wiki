@@ -18,7 +18,7 @@ In the server console, run the command:
 lp user <your username> permission set luckperms.* true
 ```
 
-What we're doing here is asking LuckPerms to grant your user the permission `luckperms.*`, giving you full access to manage LuckPerms permissioning from inside Minecraft. Doing this inside Minecraft has the added benefit of autocomplete as we run our commands.
+What we're doing here is asking LuckPerms to grant your user the permission `luckperms.*`, giving you full access to manage LuckPerms permissioning from inside Minecraft. Doing this inside Minecraft has the added benefit of autocomplete as we run our commands. (Note: Any commands run inside Minecraft needs a `/` before the command. So `lp` becomes `/lp` inside Minecraft chat)
 
 ## Step 4 - Setup For Players
 
