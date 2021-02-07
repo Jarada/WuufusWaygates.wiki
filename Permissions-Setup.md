@@ -1,4 +1,4 @@
-# Easy Guide to Permissions
+## Easy Guide to Permissions
 
 If you haven't had to deal with permissions before, it can be a little daunting trying to figure things out. This guide is to help you setup Waygates alongside the popular permissions plugin LuckPerms.
 
