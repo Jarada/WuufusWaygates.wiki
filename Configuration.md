@@ -57,13 +57,13 @@ Below is an example where not only have we changed two emerald blocks to four di
 
 ### Gate Activation Effects
 
-Available options for particles on gate effects include:
+Other than Nether gates, which use the default setup, the plugin allows for Magic and Water type gates. These gates produce custom particule effects which can be modified using the available configuration option, as so:
 
-- Heavy (10 ticks per particle generation)
-- Normal (20 ticks per particle generation)
-- Light (30 ticks per particle generation)
-- Pulse (60 ticks per particle generation)
-- None (No particle generation)
+- `heavy` 10 ticks per particle generation (the original from 1.3)
+- `normal` 20 ticks per particle generation (the default)
+- `light` 30 ticks per particle generation
+- `pulse` 60 ticks per particle generation
+- `none` No particle generation
 
 ### Messages
 
