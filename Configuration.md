@@ -16,6 +16,9 @@ Waygates:
   # Time that Timed Waygates remain open in seconds (min 5, max 300)
   WG_GATE_ACTIVATION_TIME: 20
 
+  # The number of particles spawned for Magic and Water gate activation effects (see below for options)
+  WG_GATE_EFFECT_PARTICLES: normal
+
   # The minimal distance in blocks around a gate a player can't build another gate (min 1, max 50)
   WG_GATE_MINIMAL_DISTANCE: 1
 
@@ -51,6 +54,16 @@ Below is an example where not only have we changed two emerald blocks to four di
       OBSIDIAN: 2
       GOLD_BLOCK: 1
 ```
+
+### Gate Activation Effects
+
+Available options for particles on gate effects include:
+
+- Heavy (10 ticks per particle generation)
+- Normal (20 ticks per particle generation)
+- Light (30 ticks per particle generation)
+- Pulse (60 ticks per particle generation)
+- None (No particle generation)
 
 ### Messages
 
