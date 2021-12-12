@@ -22,6 +22,9 @@ Waygates:
   # The minimal distance in blocks around a gate a player can't build another gate (min 1, max 50)
   WG_GATE_MINIMAL_DISTANCE: 1
 
+  # Whether or not the item used to change a gate's icon is consumed on use
+  WG_GATE_ICON_CHANGE_CONSUMES: false
+
   # Whether or not the Waygate Constructor is consumed on use
   WG_CONSTRUCTOR_CONSUMES: true
 
