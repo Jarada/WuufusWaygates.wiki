@@ -62,7 +62,7 @@ Below is an example where not only have we changed two emerald blocks to four di
 
 Other than Nether gates, which use the default setup, the plugin allows for Magic and Water type gates. These gates produce custom particule effects which can be modified using the available configuration option, as so:
 
-- `heavy` 10 ticks per particle generation (the original from 1.3)
+- `heavy` 10 ticks per particle generation
 - `normal` 20 ticks per particle generation (the default)
 - `light` 30 ticks per particle generation
 - `pulse` 60 ticks per particle generation
