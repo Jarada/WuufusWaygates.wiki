@@ -89,10 +89,14 @@ Permissions listed under each permission are the children of that permission.
 * `wg.create.network.private` | Create private networks
 * `wg.create.network.invite` | Create invite networks
 * `wg.icon.change` | Change icons on gates
+* `wg.view.*`
 
 `wg.craft.*` | Craft Waygate Constructors and Waygate Keys
 * `wg.craft.constructor`
 * `wg.craft.key`
+
+`wg.view.*` | View Restricted information about gates
+* `wg.view.coords` | View gate coordinates
 
 ### Gate Permissions
 
