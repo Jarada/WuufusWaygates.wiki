@@ -4,6 +4,9 @@ Waygates:
   # Max Area for Gate Construction
   MAX_AREA: 200
 
+  # Menu Size (see below for options)
+  MENU_SIZE: compact
+
   # Max Length for Gate Names
   WG_NAME_MAX_LENGTH: 18
 
@@ -12,6 +15,9 @@ Waygates:
 
   # Max Length for Network Names
   WG_NETWORK_NAME_MAX_LENGTH: 18
+
+  # Max Distance the Waygate Controller can connect to gate from (min 1, max 50)
+  WG_CONTROLLER_DISTANCE: 50
 
   # Time that Timed Waygates remain open in seconds (min 5, max 300)
   WG_GATE_ACTIVATION_TIME: 20
@@ -24,6 +30,9 @@ Waygates:
 
   # Whether or not the item used to change a gate's icon is consumed on use
   WG_GATE_ICON_CHANGE_CONSUMES: false
+
+  # Whether or not the Waygate Control Creator is consumed on use
+  WG_CONTROL_CREATOR_CONSUMES: true
 
   # Whether or not the Waygate Constructor is consumed on use
   WG_CONSTRUCTOR_CONSUMES: true
@@ -67,6 +76,17 @@ Other than Nether gates, which use the default setup, the plugin allows for Magi
 - `light` 30 ticks per particle generation
 - `pulse` 60 ticks per particle generation
 - `none` No particle generation
+
+### Menu Size
+
+There are six different possible menu sizes. Note that most menu sizes simply reconfigure the menu inside the current size, but the resize mode will instead rebuild the entire menu at the appropriate size each time.
+
+- `compact` 2 rows
+- `small` 3 rows
+- `medium` 4 rows
+- `large` 5 rows
+- `max` 6 rows
+- `resize` closes and reopens menu to appropriate size
 
 ### Messages
 
