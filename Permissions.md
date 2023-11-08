@@ -85,15 +85,22 @@ Permissions listed under each permission are the children of that permission.
 * `wg.craft.*`
 * `wg.key.use` | Use Waygate Keys to activate gates
 * `wg.assign.*` | Assign gates as private, hidden, fixed destination, and/or always on
+* `wg.create.control` | Create controllers
 * `wg.create.gate` | Create gates
 * `wg.create.network.private` | Create private networks
 * `wg.create.network.invite` | Create invite networks
 * `wg.icon.change` | Change icons on gates
 * `wg.view.*`
 
-`wg.craft.*` | Craft Waygate Constructors and Waygate Keys
+`wg.craft.*` | Craft Waygate Control Creators, Constructors and Waygate Keys
+* `wg.craft.control.creator`
 * `wg.craft.constructor`
 * `wg.craft.key`
+
+`wg.keep.*` | Avoid Consumption of Control Creators, Constructors and Waygate Keys
+* `wg.keep.control.creator`
+* `wg.keep.constructor`
+* `wg.keep.key`
 
 `wg.view.*` | View Restricted information about gates
 * `wg.view.coords` | View gate coordinates
@@ -134,5 +141,6 @@ Permissions listed under each permission are the children of that permission.
 This is a catch all for creating everything, if you are using custom permission groups
 
 `wg.create.*`
+* `wg.create.control`
 * `wg.create.gate`
 * `wg.create.network.*`
