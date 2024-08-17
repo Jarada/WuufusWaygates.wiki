@@ -22,6 +22,9 @@ Waygates:
   # Time that Timed Waygates remain open in seconds (min 5, max 300)
   WG_GATE_ACTIVATION_TIME: 20
 
+  # Whether gates created default to Always On mode
+  WG_GATE_DEFAULT_ALWAYS_ON: false
+
   # The number of particles spawned for Magic and Water gate activation effects (see below for options)
   WG_GATE_EFFECT_PARTICLES: normal
 
@@ -45,6 +48,9 @@ Waygates:
 
   # Whether or not zombie pigmen are allowed to spawn around Waygates
   WG_ZOMBIE_PIGMAN_ALLOWED: false
+  
+  # Whether players can discover recipes based upon their permissions to craft those items
+  WG_GIVE_PLAYERS_RECIPES: false
 
   # The blocks required for building Waygates
   BLOCKS_REQUIRED:
