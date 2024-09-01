@@ -56,6 +56,30 @@ Waygates:
   BLOCKS_REQUIRED:
     '1':
       EMERALD_BLOCK: 2
+
+  # The Recipe Materials used in the Recipes below
+  RECIPE_MATERIALS:
+    R: REDSTONE
+    K: FEATHER
+    G: GOLD_NUGGET
+  # +: WAYGATE_KEY         - Not configurable. Can be used in either the constructor or control recipe.
+  # $: WAYGATE_CONSTRUCTOR - Not configurable. Can be used in only the control recipe.
+
+  # The Recipe Definitions, and Items Produced, for the Key, Constructor and Controller
+  RECIPE_DEFINITIONS:
+    WAYGATE_KEY_ITEM: FEATHER
+    WAYGATE_KEY_RECIPE:
+      - RRR
+      - RKR
+      - RRR
+    WAYGATE_CONSTRUCTOR_ITEM: GOLD_NUGGET
+    WAYGATE_CONSTRUCTOR_RECIPE:
+      - RRR
+      - RGR
+      - RRR
+    WAYGATE_CONTROL_ITEM: IRON_NUGGET
+    WAYGATE_CONTROL_RECIPE:
+      - $+$
 ```
 
 ### Blocks Required
@@ -71,6 +95,30 @@ Below is an example where not only have we changed two emerald blocks to four di
     '2':
       OBSIDIAN: 2
       GOLD_BLOCK: 1
+```
+
+### Recipes
+
+The Recipe Materials and Recipe Definitions allow you to customise the recipes and items for the key components (the Key, Constructor and Controller) of Waygates. You setup the items used in the Recipes in the Recipe Materials section, assigning each a specific letter. You can then setup the Recipe using the Recipe Definitions section, in a 3x3 grid, and the eventual item produced from the Recipe.
+
+You are advised to use items that do not place blocks and do not otherwise interact with the world around you. Support for issues encountered when using invalid items shall not be provided, so use this feature with care!
+
+The following example changes the Key to an Amethyst Shard, and has the recipe have you place the shard on a bed of feathers.
+
+```
+  RECIPE_MATERIALS:
+    S: AMETHYST_SHARD
+    R: REDSTONE
+    K: FEATHER
+    G: GOLD_NUGGET
+
+  # The Recipe Definitions, and Items Produced, for the Key, Constructor and Controller
+  RECIPE_DEFINITIONS:
+    WAYGATE_KEY_ITEM: AMETHYST_SHARD
+    WAYGATE_KEY_RECIPE:
+      - RRR
+      - RSR
+      - KKK
 ```
 
 ### Gate Activation Effects
