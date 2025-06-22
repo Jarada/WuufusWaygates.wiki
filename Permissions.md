@@ -72,6 +72,7 @@ Permissions listed under each permission are the children of that permission.
 `wg.command.world.*` | Grants ability to view/modify gates in worlds
 * `wg.command.world.list` | list gates in world
 * `wg.command.world.delete` | delete gates in world
+* `wg.command.world.reset` | reset gates in world to nether effect
 
 ### Player Permissions
 
@@ -111,6 +112,8 @@ Permissions listed under each permission are the children of that permission.
 * `wg.assign.alwayson` | Always On flag
 * `wg.assign.destination` | Fixed destination flag
 * `wg.assign.effect` | Gate activation effect flag
+* `wg.assign.effect.magic` | Can select magic effect for gate
+* `wg.assign.effect.water` | Can select water effect for gate
 * `wg.assign.private` | Private gate flag
 * `wg.assign.hidden` | Hidden gate flag
 
